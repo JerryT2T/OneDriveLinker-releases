@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "app": "onedrivelinker",
+  "name": "OneDriveLinker",
+  "version": "1.1.0",
+  "channel": "stable",
+  "tag": "v1.1.0",
+  "sourceRepo": "JerryT2T/OneDriveLinker",
+  "sourceCommit": "a6cb9db57994928c192588d728a18c7928816820",
+  "publishedAt": "2026-11-29T09:58:40.920Z",
+  "notesUrl": "https://github.com/JerryT2T/OneDriveLinker-releases/releases/tag/v1.1.0",
+  "assets": [
+    {
+      "name": "OneDriveLinker-portable-x64.zip",
+      "kind": "portable",
+      "size": 66063455,
+      "sha256": "a737c04ed1ce8dcc6050b9c075582e21153c6260249a10e7b1ac2d95a25ada10",
+      "url": "https://github.com/JerryT2T/OneDriveLinker-releases/releases/download/v1.1.0/OneDriveLinker-portable-x64.zip"
+    },
+    {
+      "name": "OneDriveLinker-x64.exe",
+      "kind": "exe",
+      "size": 71647978,
+      "sha256": "d9f3a3ed7bd9e4f8702d348d1515a1f1798458e0d86e0f545de8602cb998cb09",
+      "url": "https://github.com/JerryT2T/OneDriveLinker-releases/releases/download/v1.1.0/OneDriveLinker-x64.exe"
+    }
+  ]
+}
